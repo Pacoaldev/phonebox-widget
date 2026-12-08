@@ -65,8 +65,12 @@ The gateway knows nothing about panels and PhoneBox knows nothing about the gate
    NOX9GO_DEVICE_TOKEN=<token> bun bridge/phonebox-push.mjs
    ```
 
-4. On the phone, add a page and drop in the **Custom HTML** widget, then paste the content of the widget you want
-   from [`widgets/`](widgets). Or import a ready-made page from [`pages/`](pages) through the PhoneBox editor.
+4. On the phone, add a page, drop in a **Custom HTML** widget and paste the content of the widget you want from
+   [`widgets/`](widgets). That is the whole install: each file is a self-contained widget that subscribes to
+   `phonebox.on('push')` and renders whatever arrives.
+
+   The [`pages/`](pages) exports are there as a layout reference — the widget id, its `x`/`y`/`w`/`h` and its HTML.
+   Whether your PhoneBox version can import them depends on its editor; pasting the HTML always works.
 
 ### Environment
 
@@ -113,7 +117,7 @@ forever.
 | `nox9go-context-ratio.html` | Prompt and completion ratio for the current combo |
 | `nox9go-panel.html` | The full panel, everything at once |
 
-Pages in [`pages/`](pages) bundle a widget with its layout so you can import instead of building:
+The files in [`pages/`](pages) record how each panel is laid out — the widget, its `x`/`y`/`w`/`h` and its HTML:
 
 | Page | Widgets |
 |---|---|
