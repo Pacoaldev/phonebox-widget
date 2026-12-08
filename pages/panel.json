@@ -1,16 +1,18 @@
 {
   "phonebox": "pages",
   "version": 1,
-  "exported": "2026-12-08T15:40:30.786Z",
+  "exported": "2026-12-08T16:16:44.280Z",
   "pages": [
     {
-      "id": "panel",
-      "title": "NOX9GO · AI Routing Gateway",
-      "icon": "◈",
+      "id": "Panel",
+      "title": "NOX9GO_Panel",
+      "icon": "☢",
       "enabled": true,
-      "idleSec": 0,
       "widgets": [
         {
+          "appearance": {
+            "fontScale": 150
+          },
           "id": "html",
           "type": "html",
           "x": 0,

@@ -94,7 +94,7 @@ Pages in [`pages/`](pages) bundle a widget with its layout so you can import ins
 | `connection-stream-inspector.json` — Stream Inspector & Token Ratio | `nox9go-describe-connection.html`, `nox9go-context-ratio.html` |
 | `context-ratio.json` — Context & Ratio | `nox9go-context-ratio.html` |
 | `combo-bottleneck-fallback-watcher.json` — Combo Bottleneck & Fallback Watcher | `nox9go-bottleneck-watcher.html` |
-| `panel.json` — NOX9GO · AI Routing Gateway | `nox9go-panel.html` |
+| `panel.json` — NOX9GO_Panel | `nox9go-panel.html` |
 
 `nox9go-connections-panel.html` and `nox9go-op-providershud.html` have no bundled page yet: add them as a Custom
 HTML widget, or export the page from the editor and open a pull request.
