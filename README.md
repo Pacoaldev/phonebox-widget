@@ -8,26 +8,31 @@ maintained here; PhoneBox does not review or ship it.
 
 ## Panels
 
+Captured on a phone, against a live gateway.
+
 <table>
 <tr>
-<td width="50%"><img src="docs/screenshots/connections.png" width="100%" alt="Topology-Routing panel: three sources into the gateway core, out to the routing targets"><br>
+<td width="50%"><img src="docs/screenshots/connections.png" width="100%" alt="Topology-Routing: sources into the gateway core, out to the routing targets"><br>
 <b>Topology-Routing</b> · <code>pages/connections.json</code></td>
-<td width="50%"><img src="docs/screenshots/panel.png" width="100%" alt="NOX9GO_Panel: today's requests and tokens, the active combo and every member's latency"><br>
+<td width="50%"><img src="docs/screenshots/panel.png" width="100%" alt="NOX9GO panel: today's requests and tokens, the active combo and every member's latency"><br>
 <b>NOX9GO_Panel</b> · <code>pages/panel.json</code></td>
 </tr>
 <tr>
 <td width="50%"><img src="docs/screenshots/combo-bottleneck-fallback-watcher.png" width="100%" alt="Combo Bottleneck and Fallback Watcher: the slowest step and the failure rank"><br>
 <b>Combo Bottleneck &amp; Fallback Watcher</b> · <code>pages/combo-bottleneck-fallback-watcher.json</code></td>
-<td width="50%" valign="top">The other four pages ship the same way; their files are in the table below.
-
-<ul>
-<li>Live Pipeline &amp; Combo Chain</li>
-<li>Latency &amp; Incident Radar</li>
-<li>Stream Inspector &amp; Token Ratio</li>
-<li>Context &amp; Ratio</li>
-</ul>
-
-Captured on a phone with the panel running against a live gateway.</td>
+<td width="50%"><img src="docs/screenshots/live-pipeline-combo-chain.png" width="100%" alt="Live Pipeline and Combo Chain: in-flight streams beside the combo member list"><br>
+<b>Live Pipeline &amp; Combo Chain</b> · <code>pages/live-pipeline-combo-chain.json</code></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/screenshots/connection-stream-inspector.png" width="100%" alt="Stream Inspector and Token Ratio: active streams, the connections needing attention and the token ratio"><br>
+<b>Stream Inspector &amp; Token Ratio</b> · <code>pages/connection-stream-inspector.json</code></td>
+<td width="50%"><img src="docs/screenshots/context-ratio.png" width="100%" alt="Context and Ratio: prompt in, completion out and the ratio between them"><br>
+<b>Context &amp; Ratio</b> · <code>pages/context-ratio.json</code></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Latency &amp; Incident Radar</b> · <code>pages/pipeline.json</code><br>
+Ship the same way; its capture is still to come.</td>
+<td width="50%"></td>
 </tr>
 </table>
 
