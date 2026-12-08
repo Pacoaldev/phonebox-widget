@@ -6,6 +6,31 @@ topology, requests in flight, combo flow, connection health and provider state.
 Part of PhoneBox's [community add-ons](https://github.com/ersinkoc/phonebox#community-add-ons). Written and
 maintained here; PhoneBox does not review or ship it.
 
+## Panels
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/connections.png" width="100%" alt="Topology-Routing panel: three sources into the gateway core, out to the routing targets"><br>
+<b>Topology-Routing</b> · <code>pages/connections.json</code></td>
+<td width="50%"><img src="docs/screenshots/panel.png" width="100%" alt="NOX9GO_Panel: today's requests and tokens, the active combo and every member's latency"><br>
+<b>NOX9GO_Panel</b> · <code>pages/panel.json</code></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/screenshots/combo-bottleneck-fallback-watcher.png" width="100%" alt="Combo Bottleneck and Fallback Watcher: the slowest step and the failure rank"><br>
+<b>Combo Bottleneck &amp; Fallback Watcher</b> · <code>pages/combo-bottleneck-fallback-watcher.json</code></td>
+<td width="50%" valign="top">The other four pages ship the same way; their files are in the table below.
+
+<ul>
+<li>Live Pipeline &amp; Combo Chain</li>
+<li>Latency &amp; Incident Radar</li>
+<li>Stream Inspector &amp; Token Ratio</li>
+<li>Context &amp; Ratio</li>
+</ul>
+
+Captured on a phone with the panel running against a live gateway.</td>
+</tr>
+</table>
+
 ## How it works
 
 Two parts, one bridge and the panels that read it:
