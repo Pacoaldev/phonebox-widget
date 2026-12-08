@@ -30,9 +30,8 @@ Captured on a phone, against a live gateway.
 <b>Context &amp; Ratio</b> · <code>pages/context-ratio.json</code></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><b>Latency &amp; Incident Radar</b> · <code>pages/pipeline.json</code><br>
-Ship the same way; its capture is still to come.</td>
-<td width="50%"></td>
+<td width="50%"><img src="docs/screenshots/pipeline.png" width="100%" alt="Latency and Incident Radar: in-flight streams beside the step latency radar and the active route"><br>
+<b>Latency &amp; Incident Radar</b> · <code>pages/pipeline.json</code></td><td width="50%"></td>
 </tr>
 </table>
 
